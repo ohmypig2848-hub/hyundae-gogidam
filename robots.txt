@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ohmypig2848-hub.github.io/hyundae-gogidam/sitemap.xml
